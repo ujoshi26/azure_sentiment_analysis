@@ -1,15 +1,15 @@
 Features:
-Scheduled execution: Runs every hour using cron syntax
+Scheduled execution: Runs every hour using cron syntax, change the freqeuncy based on your need.
 Manual trigger: Can be triggered manually via GitHub's workflow dispatch
-Comprehensive data: Captures temperature, humidity, pressure, wind, and weather description
+Comprehensive data: Captures publicly available feedback on a product/service from various sources
 Error handling: Includes proper logging and error handling
 Timestamped files: Each record is stored with a unique timestamp-based filename
 JSON format: Data is stored in a structured JSON format for easy processing
 
 File Structure:
-The temperature data will be stored in Azure Blob Storage with this structure:
-temperature/
+The ingested data will be stored in Azure Blob Storage with this structure:
+Feedback/
 ├── 2024-03-15T14-00-00-123456Z.json
 ├── 2024-03-15T15-00-00-789012Z.json
 └── ...
-Each JSON file contains detailed weather information including temperature, humidity, pressure, wind conditions, and more. The action will run reliably every hour and store historical temperature data for analysis.
+Each JSON file contains detailed product feedback information. The action will run reliably every hour and store historical data for analysis.
