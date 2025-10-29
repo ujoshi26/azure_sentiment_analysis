@@ -24,9 +24,4 @@ jobs:
         python -m pip install --upgrade pip
         pip install requests azure-storage-blob python-dotenv
         
-    - name: Run temperature capture script
-      env:
-        OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
-        AZURE_STORAGE_CONNECTION_STRING: ${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}
-        AZURE_CONTAINER_NAME: ${{ secrets.AZURE_CONTAINER_NAME }}
-      run: python capture_temperature.py
+    

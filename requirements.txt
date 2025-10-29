@@ -1,0 +1,8 @@
+azure-functions
+requests
+azure-eventhub
+azure-ai-textanalytics
+azure-identity
+azure-storage-blob
+praw
+requests
